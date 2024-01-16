@@ -115,23 +115,9 @@ In consideration of the right to use this License’s text and the “Hardware S
 ## No Jurisdiction:
 A direct answer as [given by FSF](https://gplv3.fsf.org/denationalization-dd2.html/):
 
-Some have asked us to address the difficulties of internationalization by including, or permitting the inclusion of, a choice of law provision. We maintain that this is the wrong approach. Free software licenses should not contain choice of law clauses, for both legal and pragmatic reasons. Choice of law clauses are creatures of contract, but the substantive rights granted by the GPL are defined under applicable local copyright law. Contractual free software licenses can operate only to diminish these rights. Choice of law clauses also raise complex questions of interpretation when works of software are created by combination and extension. There is also the real danger that a choice of law clause will specify a jurisdiction that is hostile to free software principles.
+_"Some have asked us to address the difficulties of internationalization by including, or permitting the inclusion of, a choice of law provision. We maintain that this is the wrong approach. Free software licenses should not contain choice of law clauses, for both legal and pragmatic reasons. Choice of law clauses are creatures of contract, but the substantive rights granted by the GPL are defined under applicable local copyright law. Contractual free software licenses can operate only to diminish these rights. Choice of law clauses also raise complex questions of interpretation when works of software are created by combination and extension. There is also the real danger that a choice of law clause will specify a jurisdiction that is hostile to free software principles._
 
-Our revised version of section 7 makes explicit our view that the inclusion of a choice of law clause by a licensee is the imposition of an additional requirement in violation of the GPL. Moreover, if a program author or copyright holder purports to supplement the GPL with a choice of law clause, section 7 now permits any licensee to remove that clause.
-
-
-
-
-**// NOT TO PUBLISH: [INTERNAL]**
-
-<https://chat.openai.com/share/4242d2a1-aff9-466d-93ad-9cfe037c7d1c>
-
-//
-
-
-
-
-# Hardware Source License (HSL) FAQ
+_Our revised version of section 7 makes explicit our view that the inclusion of a choice of law clause by a licensee is the imposition of an additional requirement in violation of the GPL. Moreover, if a program author or copyright holder purports to supplement the GPL with a choice of law clause, section 7 now permits any licensee to remove that clause."_
 
 ## Q1: What is the Hardware Source License (HSL)?
 A: The Hardware Source License (HSL) is a license specifically designed for hardware, including physical components, designs, schematics, and related documentation. It allows free use for research, development, and private purposes, while commercial usage is subject to negotiation and payment. The license transitions to the Open Source Hardware License Strongly Reciprocal (OHL SR) after the Effective Change Date.
