@@ -115,7 +115,7 @@ In consideration of the right to use this License’s text and the “Hardware S
 - (\*\*\*) ChatGPT4 is an Artificial Intelligence Property of OpenAI and the paid version has been used “ChatGPT Plus” – between Oct. 2023 and January 2024 to support the drafter.
 
 # Q&A:
-## No Jurisdiction:
+## Q0: No Jurisdiction:
 A direct answer as [given by FSF](https://gplv3.fsf.org/denationalization-dd2.html/):
 
 _"Some have asked us to address the difficulties of internationalization by including, or permitting the inclusion of, a choice of law provision. We maintain that this is the wrong approach. Free software licenses should not contain choice of law clauses, for both legal and pragmatic reasons. Choice of law clauses are creatures of contract, but the substantive rights granted by the GPL are defined under applicable local copyright law. Contractual free software licenses can operate only to diminish these rights. Choice of law clauses also raise complex questions of interpretation when works of software are created by combination and extension. There is also the real danger that a choice of law clause will specify a jurisdiction that is hostile to free software principles._
