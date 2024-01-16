@@ -5,6 +5,8 @@
 # Summary : 
 This Licence, “**Hardware Source Licence**” or “**HSL**” is adapted to apply to hardware, including physical components, designs, schematics, and related documentation. **This “HSL” allows free use for research, development, and private purposes, while commercial usage is subject to negotiation and payment.** The terms of this licence shall transition to the Open Source Hardware following the Effective Change Date as specified herein. By default the Change Licence to be applied will be the CERN Open Source Hardware Licence Strongly Reciprocal (OHL SR). 
 
+Version 1.0 of the Hardware Source Licence is available here: https://github.com/Hardware-Source-Licence/HLS-V1.0 
+
 # Authoring Notice:
 
 - The Hardware Source Licence (this document, or the “Licence”) is not an Open Source licence. However, the Licensed Work will eventually be made available under an Open Source License, as stated in this Licence.
