@@ -1,5 +1,7 @@
-**# Hardware Source Licence (HSL)**
-
+**Hardware Source Licence (HSL)**
+<p align="center">
+  <img src="https://github.com/Hardware-Source-Licence/HLS-V1.0/assets/24481026/2f6ca58d-2f1d-45af-b477-6fdc1ac56ddb" width="25%" alt="HSL_Logo20240116"/>
+</p>
 ***
 
 # Summary : 
